@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Export Viewer",
+  "description": "A production-grade offline viewer for Telegram Desktop HTML exports and ZIP archives with Gemini AI analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
